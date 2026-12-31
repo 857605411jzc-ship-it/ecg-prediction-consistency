@@ -1,0 +1,16 @@
+{
+  "title": "ECG prediction consistency checks",
+  "upload_type": "software",
+  "description": "Python and R tools for comparing ECG predictions across batch sizes, recording order and processing conditions. Includes synthetic checks for record identity and decision thresholds. Clinical data and model weights are not included.",
+  "creators": [
+    {
+      "name": "857605411jzc-ship-it"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "electrocardiography",
+    "reproducibility",
+    "signal processing"
+  ]
+}
